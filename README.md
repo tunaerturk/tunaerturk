@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tuna</h1>
-<h3 align="center">A passionate blockchain from Turkey</h3>
+<h3 align="center">Trying to learn blockchain rn</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
